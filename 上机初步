@@ -1,0 +1,13 @@
+#include "iostream"//表示使用iostream库
+#include "cmath"//表示使用cmath库
+using namespace std;//先确定使用-4.98标准命名空间
+
+int main()//主函数
+{
+    float x, y; //浮点型函数用于储存一个或多个浮点数值
+    cin >> x ;//输入一个浮点数值
+    y = abs(x);//调用abs函数求x的绝对值，并将结果赋值给y
+    cout << y << endl;//输出y的值
+
+    return 0;//程序结束
+}
