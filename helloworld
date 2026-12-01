@@ -1,0 +1,9 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    cout <<"Hello World"<<endl;//输出Hello world字串符
+
+    return 0;
+}
